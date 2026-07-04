@@ -1,0 +1,83 @@
+html, body{
+    height: 100%;
+}
+
+@media (max-width: 768px) {
+    #navbar-toggler{
+        cursor: pointer;
+        border: none;
+    }
+    .collapse .navbar-collapse{
+        max-width:80% !important;
+    }
+    #hero .content{
+        text-align: center;
+    }
+    #hero h1{
+        font-size: 40px;
+    }
+    #hero .talk_btn{
+        padding: 10px;
+        gap:10px;
+        justify-content: center;
+        font-size: 10px;
+    }
+    #about .content{
+        width: 100%;
+    }
+    #about .content h4{
+        font-size: 28px;
+    }
+    #about .content p{
+        font-size: 10px;
+        padding-top: 0px;
+        padding-bottom: 0px;
+    }
+    #about .content a{
+        font-size: 12px;
+        border-radius: 12px;
+        padding: 8px 10px;
+    }
+    #about .content .about_img{
+        width: 100%;
+        padding: 0px;
+    }
+
+    #branding{
+         width: 100%;
+    }
+
+    #help{
+        width: 100%;
+    }
+    #help .content{
+        text-align: center !important;
+        align-items: center !important;
+    }
+    #help .para{
+        justify-content: center !important;
+    }
+    #experience .title::before{
+        left: -8%;
+    }
+    #experience .title::after{
+        left: -10.4%;
+    }
+    #experience .row{
+        padding-left: 50px;
+        position: relative;
+    }
+    #experience .row::before{
+        content: "";
+        position: absolute;
+        width: 1px;
+        height: 100%;
+        border-left: 1px dashed #7A7A7A;
+        top: -36px;
+        left: 26px;
+    }
+    #experience .line::after{
+        display: none;
+    }
+
+}

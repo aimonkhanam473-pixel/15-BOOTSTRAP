@@ -1,0 +1,347 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Potta+One&display=swap');
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --third-family: "Potta One", sans-serif;
+}
+body{
+  font-family: var(--font-family);
+}
+/*=======Nav Start==========*/
+#nav{
+}
+#nav ul li a{
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 200%;
+  color: #353535;
+  text-transform: uppercase;
+  padding: 18px 22.5px;
+  position: relative;
+}
+#nav ul li a::after{
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background-color: #353535;
+  left: 0;
+  bottom: 0;
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.4s ease-in;
+}
+#nav ul li a:hover::after{
+  visibility: visible;
+  opacity: 1;
+  width: 100%;
+}
+/*=======Nav End==========*/
+
+/*=======Hero Start==========*/
+#hero{
+  padding: 20px;
+}
+#hero .talk_btn{
+  background-color: #FFCC00;
+  border-radius: 20px;
+  display: inline-block;
+  padding: 15px 43px;
+  text-decoration: none;
+  color: #fff;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 180%;
+  color: #fff;
+}
+#hero .talk_btn .img{
+  padding-left: 8px;
+}
+#hero .talk_btn:last-child{
+  background-color: transparent;
+  outline: 1px solid #000;
+  color: #000;
+}
+#hero .btns{
+  display: flex;
+  gap: 20px;
+}
+#hero h4{
+  font-family: var(--font-family);
+font-weight: 400;
+font-size: 24px;
+color: #353535;
+}
+#hero h1{
+  font-family: var(--second-family);
+font-weight: 700;
+font-size: 64px;
+color: #353535;
+}
+#hero p{
+  font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 180%;
+color: #353535;
+}
+#hero .follow{
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+#hero .follow ul{
+  display: flex;
+  line-height: 0px;
+  list-style-type: none;
+  align-items: center;
+  gap: 15px;
+}
+#hero .follow ul a{
+  background-color: rgb(218, 233, 233);
+  padding:10px;
+  display: inline-block;
+  border-radius: 50%;
+}
+/*=======Hero End==========*/
+
+
+/*========About Start========*/
+#about{
+  background-image: linear-gradient(to right, #FFCC00, #FFF5CB);  
+}
+#about .row{
+  padding: 70px 0px 0px 0px;
+}
+#about .content h4{
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 50px;
+  color: #353535;
+}
+#about .content p{
+  font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 190%;
+color: #353535;
+padding-top: 20px;
+padding-bottom: 20px;
+}
+#about .content a{
+  font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+line-height: 180%;
+color: #353535;
+border: 1px solid #000;
+border-radius: 20px;
+padding: 17px 45px;
+}
+#about .content pic{
+  position: absolute;
+  top: 100%
+  left: 90%;
+}
+/*========About End========*/
+
+
+/*=======Quality Start=======*/
+
+#quality{
+  margin: 150px 0px;
+}
+#quality .row{
+    gap: 40px;
+}
+#quality .card{
+  background-color: #ffffff;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  text-align: center;
+  justify-content: center;
+  width: 350px;
+  padding: 40px 47px;
+}
+#quality .card img{
+  width: 78px;
+  height: 79px;
+  margin-left: 87px;
+  margin-bottom: 18px;
+}
+#quality .card h5{
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 22px;
+line-height: 180%;
+text-align: center;
+color: #353535;
+margin-bottom: 20px;
+}
+#quality .card p{
+  font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 190%;
+text-align: center;
+color: #7a7a7a;
+}
+
+/*=======Quality End=======*/
+
+
+/*=========Branding Start========*/
+#branding{
+  background-image: linear-gradient(to right, #FFCC00, #FFF5CB);
+  width: 1100px;
+  border-radius: 30px;
+  margin-top: 60px;
+  margin-left: 60px;
+  margin-right: 60px;
+  padding: 25px 0px 0px 25px;
+  display: inline-block;
+}
+#branding h4{
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 50px;
+  color: #353535;
+}
+#branding .content p{
+  font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 190%;
+color: #353535;
+padding-top: 20px;
+padding-bottom: 20px;
+}
+#branding .content a{
+  font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+line-height: 180%;
+color: #353535;
+border: 1px solid #000;
+border-radius: 20px;
+padding: 17px 45px;  
+text-decoration: none;
+}
+#branding .pic{
+  top: -15%;
+  left: 90%;
+}
+#branding .pic img{
+  display: block;
+}
+#branding .pics{
+  top: 70%;
+  left: 80%;
+}
+#branding .pics img{
+  display: block;
+}
+/*=========Branding End========*/
+
+
+/*=========Help Start========*/
+
+#help .help_card{
+  box-shadow: rgba(0, 4, 30, 0.24) 0px 3px 8px;
+  text-align: center;
+  border-radius: 20px;
+}
+#help .help_card .content h2{
+  font-family: var(--font-family);
+font-weight: 600;
+font-size: 18px;
+line-height: 180%;
+color: #353535;
+}
+#help .help_card .dlts p{
+  font-family: var(--font-family);
+font-weight: 500;
+font-size: 12px;
+line-height: 180%;
+color: #353535;
+}
+#help .help_card p{
+  font-family: var(--font-family);
+font-weight: 500;
+font-size: 14px;
+line-height: 180%;
+color: #353535;
+}
+#help .content h4{
+  font-family: var(--font-family);
+font-weight: 600;
+font-size: 18px;
+line-height: 180%;
+color: #353535;
+}
+#help .help_card{
+    transition: transform 0.3s ease-in-out;
+    }
+#help .help_card:hover{
+        transform: scale(1.05);
+    }
+#experience .content{
+  padding-bottom: 70px;
+}    
+#experience .content h4{
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 24px;
+line-height: 180%;
+color: #353535;
+}
+#experience .content p{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+line-height: 180%;
+color: #7a7a7a;
+}
+#experience .title{
+  position: relative;
+}
+#experience .title::before{
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: #52AB70;
+  z-index:2;
+  border-radius: 50%;
+  right: -72px;
+  top: -26px;
+}
+#experience .title::after{
+  content: "";
+  position: absolute;
+  width: 42px;
+  height: 42px;
+  background-color: #fff;
+  z-index: 1;
+  border-radius: 50%;
+  border: 1px dashed #7A7A7A;
+  right: -82px;
+  top: -37px;
+}
+#experience .line::after{
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 100%;
+  border-right: 1px dashed #7A7A7A;
+    top: -34px;
+    right: -63px;
+}
+#experience .waper .row:nth-child(2n+3) .title::before{
+  background-color: #ff0000;
+}
+#experience .waper .row:nth-child(2n+2) .title::before{
+  background-color: #FFCC00;
+}
+/*=========Help End========*/
